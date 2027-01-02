@@ -1,15 +1,45 @@
 # Diabetes Prediction
 
-Predict whether a patient has diabetes using multiple ML models.
+This project predicts whether a patient is likely to have diabetes using multiple machine learning models.
 
-## Models
-- Logistic Regression
-- Decision Tree (different max_depth to check overfitting/underfitting)
-- Random Forest with Cross Validation
+---
+
+## Models Used
+
+- **Logistic Regression**
+- **Decision Tree** (with different `max_depth` to observe overfitting/underfitting)
+- **Random Forest** with Cross Validation
+
+---
+
+## Dataset
+
+Uses the standard Diabetes dataset (`diabetes.csv`).
+
+---
 
 ## How to Run
+
 ```bash
 python diabetes.py
 ```
 
-Make sure `diabetes.csv` is in the same folder.
+Make sure `diabetes.csv` is present in the same folder.
+
+---
+
+## What this project covers
+
+- Data loading and basic preprocessing
+- Training multiple models
+- Comparing model performance
+- Understanding overfitting vs underfitting
+- Using Cross Validation
+
+---
+
+## Tech Stack
+
+- Python
+- Scikit-learn
+- Pandas / NumPy
